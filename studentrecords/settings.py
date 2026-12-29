@@ -13,16 +13,16 @@ SECRET_KEY = os.environ.get(
 DEBUG = os.environ.get('DEBUG', 'True') == 'True'
 
 ALLOWED_HOSTS = [
-    'student-records-website-django-1.onrender.com',
+    'student-records-website-django-3.onrender.com',
     'localhost',
     '127.0.0.1',
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://student-records-website-django-1.onrender.com',
+    'https://student-records-website-django-3.onrender.com',
 ]
 
-# Applications
+# Installed Applications
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -95,7 +95,7 @@ TIME_ZONE = 'Asia/Kolkata'
 USE_I18N = True
 USE_TZ = True
 
-# Static Files - CSS, JS, Images
+# Static Files
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
@@ -111,5 +111,4 @@ STORAGES = {
 # Email
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
 
-# Default Primary Key
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
